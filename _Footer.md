@@ -1,1 +1,2 @@
-Issues not posted here.[click here to go there](https://github.com/supergames-github/java-games/issues)
+Issues not posted here. [click here to go there](https://github.com/supergames-github/java-games/issues).
+this is a sub wiki of the [Super Games developer wiki](https://github.com/SuperGamesdev/Supergames/wiki)
