@@ -1,1 +1,5 @@
-Welcome to the java-games wiki!
+
+***
+Welcome to the java games wiki!
+
+***
