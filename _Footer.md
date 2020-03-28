@@ -1,0 +1,1 @@
+Issues not posted here.[click here to go there](https://github.com/supergames-github/java-games/issues)
